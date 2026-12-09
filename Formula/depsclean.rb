@@ -1,8 +1,8 @@
 class Depsclean < Formula
   desc "Fast, interactive CLI/TUI for discovering and removing dependency directories"
   homepage "https://github.com/panz3r/depsclean"
-  url "https://github.com/panz3r/depsclean/archive/refs/tags/v1.0.1.tar.gz"
-  sha256 "788f0567584043e185c772b6b5eb4352196fc0367db0bc1998f5d410b60dc4ff"
+  url "https://github.com/panz3r/depsclean/archive/refs/tags/v1.0.2.tar.gz"
+  sha256 "da6e186864d5124edb3acaa574091387ebd2d994bfb02df28e5f3eddc96f15e0"
   license "MPL-2.0"
   head "https://github.com/panz3r/depsclean.git", branch: "main"
 
