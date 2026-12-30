@@ -1,8 +1,8 @@
 class FirefoxBookmarks < Formula
   desc "Convert Firefox bookmark backup files directly to HTML format"
   homepage "https://github.com/panz3r/firefox-bookmarks"
-  url "https://github.com/panz3r/firefox-bookmarks/archive/refs/tags/v1.0.5.tar.gz"
-  sha256 "f6371f15994f1789f2861512827d3f5bf7985ec39528355519776877267c8a42"
+  url "https://github.com/panz3r/firefox-bookmarks/archive/refs/tags/v1.0.8.tar.gz"
+  sha256 "d93313c90b9cb08e04af9303f1b42e1ce15ae76ed2c9f1bb2521836ab4f7c612"
   license "MIT"
   head "https://github.com/panz3r/firefox-bookmarks.git", branch: "main"
 
